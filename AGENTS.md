@@ -37,7 +37,7 @@ lädt sie über `CLAUDE.md`.
 
 ## Mod-Regeln
 
-- Vor Änderungen `docs/BAUPLAN.md` lesen. Sobald es Specs oder ADRs gibt, diese ebenso.
+- Vor Änderungen `docs/BAUPLAN.md` und `docs/UEBERGABE.md` lesen. Sobald es Specs oder ADRs gibt, diese ebenso.
 - **UBOAT-Code-Mod:**
   - C#-Quellen im Mod-Ordner, Einstieg `IUserMod.OnLoaded()`, Harmony.
   - Rechte im Manifest: `Reflection`, `IO`, `Net`.
